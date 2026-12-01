@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI Bypass
 
 A local-first catalog of official APIs, public feeds, public datasets, and safer alternatives when the normal route is unavailable.
