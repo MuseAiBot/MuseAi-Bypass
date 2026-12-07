@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Bypass&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Bypass banner" />
 # MuseAi-Bypass
 > Muse AI Bypass A local-first catalog of official APIs, public feeds, public datasets, and safer alternatives when the normal route is unavailable. Important: This is a research and documentation project—not a bypass service. It does not defeat authentication, paywalls, CAPTCHA, DRM, MFA, geo-restrictions, rate limits, robots rules, or access
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
