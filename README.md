@@ -1,5 +1,7 @@
 <div align="center">
 # MuseAi-Bypass
+
+![MuseAi-Bypass](assets/hero.svg)
 > Muse AI Bypass A local-first catalog of official APIs, public feeds, public datasets, and safer alternatives when the normal route is unavailable. Important: This is a research and documentation project—not a bypass service. It does not defeat authentication, paywalls, CAPTCHA, DRM, MFA, geo-restrictions, rate limits, robots rules, or access
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
